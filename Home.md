@@ -1,17 +1,23 @@
-Welcome to the RotaryEncoder_ButtonDebounce wiki!
+# Welcome to the RotaryEncoder_ButtonDebounce wiki!
+
+
+
+## Description
+This project will show you how to set up a timer for **Encoder Mode**. It will also show you how to debounce a switch using a software method.
+
 
 ## Hardware
 * ST [NUCLEO-L432KC](https://amzn.to/3QfPB3k) Development board
 * Waveshare [Rotation Sensor](https://www.waveshare.com/rotation-sensor.htm)
 ## Software
 * ST [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html) Development Software
-
 ## Wiring
 * P1-5 to CN3-1
 * P1-4 to CN3-2
 * P1-3 to CN3-12
 * P1-2 to CN4-2
 * P1-1 to CN4-14
+![Nucleo-RotaryEncoder](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/fd683969-7925-4796-9029-2cb0e154be8c)
 ## Start a new project
 Select **File>New>STM32 Project**
 
