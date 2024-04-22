@@ -6,6 +6,12 @@ Welcome to the RotaryEncoder_ButtonDebounce wiki!
 ## Software
 * ST [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html) Development Software
 
+## Wiring
+* P1-5 to CN3-1
+* P1-4 to CN3-2
+* P1-3 to CN3-12
+* P1-2 to CN4-2
+* P1-1 to CN4-14
 ## Start a new project
 Select **File>New>STM32 Project**
 
