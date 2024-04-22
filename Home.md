@@ -1,0 +1,16 @@
+Welcome to the RotaryEncoder_ButtonDebounce wiki!
+
+## Hardware
+* ST [NUCLEO-L432KC](https://amzn.to/3QfPB3k) Development board
+* Waveshare [Rotation Sensor](https://www.waveshare.com/rotation-sensor.htm)
+## Software
+* ST [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html) Development Software
+
+## Start a new project
+Select **File>New>STM32 Project**
+
+1. Select **Board Selector** tab
+2. Type **L432** in text box
+3. Select **NUCLEO-L432KC** row
+4. Click the **Next** Button
+![image](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/73b59942-df07-40a9-bd47-dc774ccefd73)
