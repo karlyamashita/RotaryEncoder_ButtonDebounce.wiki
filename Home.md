@@ -82,4 +82,6 @@ Select **TIM1**
 
 ![mainwhileloop](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/e6587652-83cf-479e-b880-f8ba8d27fc24)
 
+### Open **main.h**
+1. Type in these lines within user code
 
