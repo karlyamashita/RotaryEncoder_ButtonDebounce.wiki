@@ -83,10 +83,18 @@ Select **TIM1**
 ![mainwhileloop](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/e6587652-83cf-479e-b880-f8ba8d27fc24)
 
 ### Open **main.h**
-1. Type in these lines within user code. 
+1. Type in these lines within user code. Some C libraries are not used but this is what I add to all my projects no matter what C libraries I need or not.
 
 ![includes](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/2a1cf3eb-b173-4880-9f45-42bf33cfed05)
 
 ### Open **stm32L4xx_it.c** file by double clicking the file in the project tree
 ![system_it](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/6d801d75-4b58-4b0a-b5ad-727acfe8ba5b)
 Add
+
+1. Add this extern
+
+![addextern](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/fef1c1ba-c138-448d-b4e4-22770e3a5ecf)
+
+1. Add this function call
+
+![addcallback](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/da6e596a-47fa-49ac-a6d2-241d398f4c2d)
