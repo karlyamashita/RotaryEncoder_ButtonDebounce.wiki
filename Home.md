@@ -87,5 +87,6 @@ Select **TIM1**
 
 ![includes](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/2a1cf3eb-b173-4880-9f45-42bf33cfed05)
 
-
-
+### Open **stm32L4xx_it.c** file by double clicking the file in the project tree
+![system_it](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/6d801d75-4b58-4b0a-b5ad-727acfe8ba5b)
+Add
