@@ -28,10 +28,5 @@ Select **File>New>STM32 Project**
 ![image](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/73b59942-df07-40a9-bd47-dc774ccefd73)
 
 
-![ProjectName](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/aaae5b4c-ae51-4b9d-93f3-fb632db8395c)
 
 ![ClickYest](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/2065d1d2-a427-4275-89d8-307b0d5ba891)
-
-![SelectTim1](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/ddb94ed0-14c9-4ec9-9b3c-919f12453772)
-![Tim1Config](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/e2243de0-4c81-4624-a112-e388020ffb1f)
-![Nvic_select](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/8252dc93-4c1d-4d0b-9da9-51bbbb21b2b6)
