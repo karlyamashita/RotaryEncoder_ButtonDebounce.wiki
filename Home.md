@@ -72,3 +72,11 @@ Select **TIM1**
 
 ![generatecode](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/c995ed7b-fb9f-4749-a857-96d633eebf61)
 
+### Download or clone project from github.
+1. Copy these files to your **new** project that you've just created. You can drag and drop from file explorer each file into the respective folder in the tree structure.
+
+![project_tree](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/fabed387-a483-42f6-82f0-6e8de101d457)
+
+### Open **main.c** from cloned project.
+1.  
+
