@@ -25,12 +25,15 @@ Select **File>New>STM32 Project**
 2. Type **L432** in text box
 3. Select **NUCLEO-L432KC** row
 4. Click the **Next** Button
+
 ![image](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/73b59942-df07-40a9-bd47-dc774ccefd73)
 
 1. Type Project name in text box
 2. Click Finish
+
 ![projectname](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/7c402e3b-7f2a-403c-8d23-62c1a358c2d9)
 
 Click Yes
+
 ![ClickYest](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/2065d1d2-a427-4275-89d8-307b0d5ba891)
 
