@@ -98,3 +98,10 @@ Add
 1. Add this function call
 
 ![addcallback](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/da6e596a-47fa-49ac-a6d2-241d398f4c2d)
+
+### Compile Project
+1. At this time you should be able to build the project without any errors. 
+
+### PollingRoutine.c
+
+# Documentation still under construction......
