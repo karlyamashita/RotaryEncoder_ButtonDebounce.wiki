@@ -77,6 +77,9 @@ Select **TIM1**
 
 ![project_tree](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/fabed387-a483-42f6-82f0-6e8de101d457)
 
-### Open **main.c** from cloned project.
-1.  
+### Open **main.c**
+1.  Type in these two lines before and within the main while loop
+
+![mainwhileloop](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/e6587652-83cf-479e-b880-f8ba8d27fc24)
+
 
