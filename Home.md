@@ -68,3 +68,7 @@ Select **TIM1**
 
 ![saveall](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/679048fd-8b98-4efa-9d4d-a66f4bc41c89)
 
+1. A popup window will ask **Do You want to generate Code**. Click **Yes**
+
+![generatecode](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/c995ed7b-fb9f-4749-a857-96d633eebf61)
+
