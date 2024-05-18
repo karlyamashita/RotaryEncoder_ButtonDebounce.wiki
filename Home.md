@@ -30,3 +30,4 @@ Select **File>New>STM32 Project**
 
 ![ProjectName](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/aaae5b4c-ae51-4b9d-93f3-fb632db8395c)
 
+![ClickYest](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/2065d1d2-a427-4275-89d8-307b0d5ba891)
