@@ -64,3 +64,7 @@ Select **TIM1**
 
 ![uartnvic](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/a5ae8b46-ff6c-4ea7-84c9-a677173953f7)
 
+1. Click Save All icon (Shift + Ctrl + S)
+
+![saveall](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/679048fd-8b98-4efa-9d4d-a66f4bc41c89)
+
