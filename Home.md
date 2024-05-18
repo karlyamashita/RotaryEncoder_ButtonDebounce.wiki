@@ -29,25 +29,39 @@ Select **File>New>STM32 Project**
 ![image](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/73b59942-df07-40a9-bd47-dc774ccefd73)
 
 1. Type Project name in text box
-2. Click Finish
+2. Click **Finish**
 
 ![projectname](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/7c402e3b-7f2a-403c-8d23-62c1a358c2d9)
 
-Click Yes
+Click **Yes**
 
 ![ClickYest](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/2065d1d2-a427-4275-89d8-307b0d5ba891)
 
-Select TIM1
+Select **TIM1**
 
 ![selectTim1](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/5a06f46c-4600-4789-8484-5c46971a982f)
 
-1. Select Encoder
+1. Select **Encoder Mode** from dropdown box
 2. Update parameters as shown
 
 ![timConfig](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/d9e0ba30-a877-48a0-8e82-82a12572d70a)
 
-1. Select NVIC settings tab
+1. Select **NVIC settings** tab
 2. Select the two check boxes
 
 ![nvic](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/6dfb65af-c5bc-4d40-8c4e-d8a9f739f593)
+
+1. Select **USART2**
+
+![selectUart2](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/c4db203e-eb52-4dd0-9799-ef23a5736bf5)
+
+1. Under **DMA settings** tab, Click **Add** button
+2. Select **USART2_RX** in dropdown box
+3. Repeat to add **USART2_TX**
+
+![uart2config](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/521fa95f-99bb-4cfe-bdd7-0ec6f9793077)
+
+1. Under **NVIC settings** tab, select **USART2 global interrupt** checkbox
+
+![uartnvic](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/a5ae8b46-ff6c-4ea7-84c9-a677173953f7)
 
