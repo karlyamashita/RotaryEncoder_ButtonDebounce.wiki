@@ -56,8 +56,7 @@ Select **TIM1**
 ![selectUart2](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/c4db203e-eb52-4dd0-9799-ef23a5736bf5)
 
 1. Under **DMA settings** tab, Click **Add** button
-2. Select **USART2_RX** in dropdown box
-3. Repeat to add **USART2_TX**
+2. Select **USART2_RX** in dropdown box. Repeat to add **USART2_TX**
 
 ![uart2config](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/521fa95f-99bb-4cfe-bdd7-0ec6f9793077)
 
