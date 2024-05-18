@@ -37,3 +37,17 @@ Click Yes
 
 ![ClickYest](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/2065d1d2-a427-4275-89d8-307b0d5ba891)
 
+Select TIM1
+
+![selectTim1](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/5a06f46c-4600-4789-8484-5c46971a982f)
+
+1. Select Encoder
+2. Update parameters as shown
+
+![timConfig](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/d9e0ba30-a877-48a0-8e82-82a12572d70a)
+
+1. Select NVIC tab
+2. Select the two check boxes
+
+![nvic](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/d36d0daa-46a1-42d8-a177-69313fb0f77a)
+
