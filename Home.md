@@ -3,7 +3,7 @@
 
 
 ## Description
-This project will show you how to set up a timer for **Encoder Mode**. It will also show you how to debounce a switch using a software method.
+This project will show you how to set up a timer for **Encoder Mode**. It will also show you how to debounce a switch using a software method. When the encoder is turned, it'll send the value out to a connected serial terminal like Docklight. 
 
 
 ## Hardware
@@ -11,6 +11,7 @@ This project will show you how to set up a timer for **Encoder Mode**. It will a
 * Waveshare [Rotation Sensor](https://www.waveshare.com/rotation-sensor.htm)
 ## Software
 * ST [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html) Development Software
+* [Docklight](https://docklight.de/) Serial Terminal Software
 ## Wiring
 * P1-5 to CN3-1
 * P1-4 to CN3-2
