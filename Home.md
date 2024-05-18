@@ -46,8 +46,8 @@ Select TIM1
 
 ![timConfig](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/d9e0ba30-a877-48a0-8e82-82a12572d70a)
 
-1. Select NVIC tab
+1. Select NVIC settings tab
 2. Select the two check boxes
 
-![nvic](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/d36d0daa-46a1-42d8-a177-69313fb0f77a)
+![nvic](https://github.com/karlyamashita/RotaryEncoder_ButtonDebounce/assets/344712/6dfb65af-c5bc-4d40-8c4e-d8a9f739f593)
 
